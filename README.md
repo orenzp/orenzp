@@ -1,6 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Oren! 👋</h1>
-  <h3>An ex-Windows Sys-Admin turned DevOps Engineer, and I never looked back.</h3>
+  <h3>An ex-Windows Sys-Admin turned Senior DevOps Engineer, and I never looked back.</h3>
+  <p><i>"AI broke it, AI can fix it."</i></p>
   <br>
   <a href="https://linkedin.com/in/orenzipori" target="blank">
     <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -10,7 +11,7 @@
 <br>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0077B5&center=true&vCenter=true&width=600&lines=Senior+DevOps+Engineer;Kubernetes+%26+Cloud+Enthusiast;Automation+Advocate;Lifelong+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0077B5&center=true&vCenter=true&width=650&lines=Senior+DevOps+Engineer+%40+AU10TIX;Kubernetes+Enthusiast+%26+Git+Advocate;Terraform+%26+Cloud+Automation+Specialist;AI+Broke+It%2C+AI+Can+Fix+It" alt="Typing SVG" />
 </div>
 
 <br>
@@ -19,13 +20,13 @@
   <tr>
     <td width="50%" valign="top">
       <h2>Who Am I :bird:</h2>
-      <p>I have been working in IT for the last 20 years until I transitioned to being a DevOps Engineer. I am currently working as a Senior DevOps Engineer at a large FinTech company in Israel.</p>
-      <p>My responsibilities include researching new technologies, helping implement DevOps methodologies, and promoting the "DevOps Way" to other team members.</p>
+      <p>After 20+ years in IT administration and infrastructure leadership, I transitioned into DevOps engineering and never looked back. I currently work as a <b>Senior DevOps Engineer at AU10TIX</b>, following senior DevOps roles at <b>AT&T Israel R&D Center</b> and <b>eToro</b>.</p>
+      <p>As a <b>Kubernetes Enthusiast</b> and <b>Git Advocate</b>, I believe in the spirit of DevOps and its four pillars: <b>Communication, Collaboration, Automation, and Monitoring</b>.</p>
     </td>
     <td width="50%" valign="top">
-      <h2>My Goal :goal_net:</h2>
-      <p>My goal is to constantly improve my knowledge and experience as a DevOps engineer.</p>
-      <p>I created this GitHub account to showcase and document the various private projects I'm working on. It's a simple and effective way to incrementally improve my skills and share my journey with others.</p>
+      <h2>What I Do & My Goal :goal_net:</h2>
+      <p>I specialize in building scalable cloud infrastructure and automation pipelines—from reusable <b>Terraform</b> modules on <b>Azure & AWS</b> to <b>Kubernetes (EKS/AKS)</b>, <b>GitOps (Argo & Flux)</b>, and <b>DevSecOps</b> CI/CD pipelines.</p>
+      <p>I use this GitHub account to showcase and document my private projects, continuously sharpen my skills, and share my DevOps journey with others.</p>
     </td>
   </tr>
 </table>
@@ -72,11 +73,36 @@ graph TD
 
 ### 🛠️ Tech Stack & Tools
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,linux,py,bash,git,vscode,vim,jenkins,githubactions,postman,raspberrypi,md&perline=8" alt="My Skills" />
-  </a>
-</p>
+<table align="center" width="100%">
+  <tr align="center">
+    <th>☁️ Cloud & Infra</th>
+    <th>☸️ Containers & CI/CD</th>
+    <th>🐧 Languages & OS</th>
+    <th>🔧 Tools & Editors</th>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=aws,azure,terraform,raspberrypi" alt="Cloud & Infra" />
+      </a>
+    </td>
+    <td>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=kubernetes,docker,githubactions,jenkins" alt="Containers & CI/CD" />
+      </a>
+    </td>
+    <td>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=linux,bash,py,md" alt="Languages & OS" />
+      </a>
+    </td>
+    <td>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=git,vscode,vim,postman" alt="Tools & Editors" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
