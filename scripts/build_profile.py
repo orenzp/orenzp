@@ -206,9 +206,9 @@ def build_about() -> None:
 <text x="466" y="76" class="cy" font-weight="700" style="font-size:13px">// MISSION_AND_FOCUS</text>
 <text x="466" y="102" class="fg" style="font-size:13px">Scalable cloud infra &amp; reusable</text>
 <text x="466" y="122" class="fg" style="font-size:13px"><tspan class="wh" font-weight="700">Terraform</tspan> modules on <tspan class="cy">Azure &amp; AWS</tspan>.</text>
-<text x="466" y="150" class="fg" style="font-size:13px">Kubernetes (<tspan class="cy">EKS/AKS</tspan>), GitOps (<tspan class="cy">Argo/Flux</tspan>),</text>
-<text x="466" y="170" class="fg" style="font-size:13px">DevSecOps CI/CD &amp; <tspan class="gr">agentic workflows</tspan>.</text>
-<text x="466" y="196" class="dim" style="font-size:12px">Documenting &amp; sharing private lab builds.</text>
+<text x="466" y="148" class="fg" style="font-size:13px">Kubernetes (<tspan class="cy">EKS/AKS</tspan>) &amp; DevSecOps CI/CD.</text>
+<text x="466" y="170" class="fg" style="font-size:13px">GitOps: <tspan class="cy">ArgoCD</tspan> (work) · <tspan class="gr">FluxCD</tspan> (private).</text>
+<text x="466" y="196" class="dim" style="font-size:12px">AI-driven agentic workflows &amp; lab builds.</text>
 
 <line x1="52" y1="234" x2="828" y2="234" stroke="#00d9ff" stroke-opacity=".2" stroke-dasharray="4 4"/>
 """
@@ -283,12 +283,12 @@ def build_homelab() -> None:
 
 <!-- Box 2: K8s Cluster + FluxCD -->
 <rect x="344" y="58" width="484" height="142" fill="#00d9ff" fill-opacity=".03" stroke="#00d9ff" stroke-opacity=".4" stroke-dasharray="6 3"/>
-<text x="360" y="78" class="cy" font-weight="700" style="font-size:12px">HOME_LAB_CLUSTER (K8S)</text>
+<text x="360" y="78" class="cy" font-weight="700" style="font-size:12px">HOME_LAB_CLUSTER (K8S // PRIVATE)</text>
 
 <rect x="362" y="92" width="176" height="90" fill="#3fb950" fill-opacity=".06" stroke="#3fb950" stroke-opacity=".6"/>
 <path d="M362 104V92H374" fill="none" stroke="#3fb950" stroke-width="2"/>
 <text x="378" y="118" class="gr" font-weight="700" style="font-size:13px">FluxCD</text>
-<text x="378" y="138" class="fg" style="font-size:12px">GitOps Operator</text>
+<text x="378" y="138" class="fg" style="font-size:12px">Private GitOps</text>
 <text x="378" y="164" class="dim" style="font-size:11px">reconcile: 1m</text>
 
 <!-- Flow arrows to Apps -->
@@ -307,12 +307,13 @@ def build_homelab() -> None:
 <text x="638" y="168" class="wh" font-weight="700" style="font-size:13px">Pi-Hole DNS</text>
 <circle class="dot" cx="794" cy="163" r="3.5" fill="#3fb950"/>
 
-<line x1="52" y1="224" x2="828" y2="224" stroke="#00d9ff" stroke-opacity=".2" stroke-dasharray="4 4"/>
+<text x="52" y="218" class="dim" style="font-size:12px">// gitops: <tspan class="gr">FluxCD</tspan> for private projects · <tspan class="cy">ArgoCD</tspan> for work environments</text>
+<line x1="52" y1="234" x2="828" y2="234" stroke="#00d9ff" stroke-opacity=".2" stroke-dasharray="4 4"/>
 """
     svg = panel_wrap(
         "Home Lab Kubernetes & GitOps Topology",
-        "GitHub cluster config YAML syncs with FluxCD on a Kubernetes Home Lab cluster to deploy and reconcile Home Assistant and Pi-Hole.",
-        232,
+        "Private projects use FluxCD on a Kubernetes Home Lab cluster (Home Assistant, Pi-Hole); work projects use ArgoCD for GitOps.",
+        242,
         body,
     )
     (ASSETS / "homelab.svg").write_text(svg, encoding="utf-8")
@@ -321,7 +322,7 @@ def build_homelab() -> None:
 def build_stack() -> None:
     rows = [
         ("cloud & infra", [("AWS", "#00d9ff"), ("Azure", "#00d9ff"), ("Terraform", "#00d9ff"), ("Raspberry Pi", "#00d9ff")]),
-        ("k8s & ci/cd", [("Kubernetes", "#00d9ff"), ("Docker", "#00d9ff"), ("GitHub Actions", "#00d9ff"), ("Jenkins", "#00d9ff"), ("FluxCD", "#00d9ff"), ("Argo", "#00d9ff")]),
+        ("k8s & ci/cd", [("Kubernetes", "#00d9ff"), ("Docker", "#00d9ff"), ("GitHub Actions", "#00d9ff"), ("Jenkins", "#00d9ff"), ("ArgoCD", "#00d9ff"), ("FluxCD", "#3fb950")]),
         ("ai & agents", [("Claude Code", "#d97757"), ("Google Gemini", "#a78bfa"), ("Antigravity", "#00d9ff")]),
         ("lang & os", [("Linux", "#00d9ff"), ("Bash", "#00d9ff"), ("Python", "#00d9ff"), ("Markdown", "#00d9ff")]),
         ("tools", [("Git", "#00d9ff"), ("VS Code", "#00d9ff"), ("Vim", "#00d9ff"), ("Postman", "#00d9ff")]),
