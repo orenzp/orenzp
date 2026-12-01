@@ -58,10 +58,10 @@ text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,mon
 <text x="550.0" y="117" font-weight="700" fill="#00d9ff" style="font-size:13px">Jenkins</text>
 <rect x="629.7" y="98" width="74.6" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
 <path d="M629.7 106V98H637.7" fill="none" stroke="#00d9ff" stroke-width="2"/>
-<text x="642.7" y="117" font-weight="700" fill="#00d9ff" style="font-size:13px">FluxCD</text>
-<rect x="714.3000000000001" y="98" width="58.4" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
-<path d="M714.3000000000001 106V98H722.3000000000001" fill="none" stroke="#00d9ff" stroke-width="2"/>
-<text x="727.3000000000001" y="117" font-weight="700" fill="#00d9ff" style="font-size:13px">Argo</text>
+<text x="642.7" y="117" font-weight="700" fill="#00d9ff" style="font-size:13px">ArgoCD</text>
+<rect x="714.3000000000001" y="98" width="74.6" height="28" fill="#3fb950" fill-opacity=".07" stroke="#3fb950" stroke-opacity=".55"/>
+<path d="M714.3000000000001 106V98H722.3000000000001" fill="none" stroke="#3fb950" stroke-width="2"/>
+<text x="727.3000000000001" y="117" font-weight="700" fill="#3fb950" style="font-size:13px">FluxCD</text>
 </g>
 <g class="ln" style="animation-delay:0.35s">
 <text x="52" y="159" class="dim" style="font-size:13px">ai &amp; agents</text>

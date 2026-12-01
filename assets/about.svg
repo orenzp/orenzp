@@ -43,9 +43,9 @@ text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,mon
 <text x="466" y="76" class="cy" font-weight="700" style="font-size:13px">// MISSION_AND_FOCUS</text>
 <text x="466" y="102" class="fg" style="font-size:13px">Scalable cloud infra &amp; reusable</text>
 <text x="466" y="122" class="fg" style="font-size:13px"><tspan class="wh" font-weight="700">Terraform</tspan> modules on <tspan class="cy">Azure &amp; AWS</tspan>.</text>
-<text x="466" y="150" class="fg" style="font-size:13px">Kubernetes (<tspan class="cy">EKS/AKS</tspan>), GitOps (<tspan class="cy">Argo/Flux</tspan>),</text>
-<text x="466" y="170" class="fg" style="font-size:13px">DevSecOps CI/CD &amp; <tspan class="gr">agentic workflows</tspan>.</text>
-<text x="466" y="196" class="dim" style="font-size:12px">Documenting &amp; sharing private lab builds.</text>
+<text x="466" y="148" class="fg" style="font-size:13px">Kubernetes (<tspan class="cy">EKS/AKS</tspan>) &amp; DevSecOps CI/CD.</text>
+<text x="466" y="170" class="fg" style="font-size:13px">GitOps: <tspan class="cy">ArgoCD</tspan> (work) · <tspan class="gr">FluxCD</tspan> (private).</text>
+<text x="466" y="196" class="dim" style="font-size:12px">AI-driven agentic workflows &amp; lab builds.</text>
 
 <line x1="52" y1="234" x2="828" y2="234" stroke="#00d9ff" stroke-opacity=".2" stroke-dasharray="4 4"/>
 

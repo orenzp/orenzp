@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="232" viewBox="0 0 880 232" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="242" viewBox="0 0 880 242" role="img" aria-labelledby="t d">
 <title id="t">Home Lab Kubernetes &amp; GitOps Topology</title>
-<desc id="d">GitHub cluster config YAML syncs with FluxCD on a Kubernetes Home Lab cluster to deploy and reconcile Home Assistant and Pi-Hole.</desc>
+<desc id="d">Private projects use FluxCD on a Kubernetes Home Lab cluster (Home Assistant, Pi-Hole); work projects use ArgoCD for GitOps.</desc>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:14px}
 .dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.wh{fill:#f0fbff}.or{fill:#d97757}.pu{fill:#a78bfa}
@@ -21,9 +21,9 @@ text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,mon
 <filter id="sglow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
 
 </defs>
-<path d="M16 -40V272M864 -40V272" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
-<rect x="16" y="0" width="848" height="232" fill="#03040a"/>
-<rect x="16" y="0" width="848" height="232" fill="url(#grid)"/>
+<path d="M16 -40V282M864 -40V282" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<rect x="16" y="0" width="848" height="242" fill="#03040a"/>
+<rect x="16" y="0" width="848" height="242" fill="url(#grid)"/>
 
 <text x="52" y="34" class="dim"><tspan class="gr">$</tspan> kubectl get topology -n homelab --watch</text>
 
@@ -42,12 +42,12 @@ text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,mon
 
 <!-- Box 2: K8s Cluster + FluxCD -->
 <rect x="344" y="58" width="484" height="142" fill="#00d9ff" fill-opacity=".03" stroke="#00d9ff" stroke-opacity=".4" stroke-dasharray="6 3"/>
-<text x="360" y="78" class="cy" font-weight="700" style="font-size:12px">HOME_LAB_CLUSTER (K8S)</text>
+<text x="360" y="78" class="cy" font-weight="700" style="font-size:12px">HOME_LAB_CLUSTER (K8S // PRIVATE)</text>
 
 <rect x="362" y="92" width="176" height="90" fill="#3fb950" fill-opacity=".06" stroke="#3fb950" stroke-opacity=".6"/>
 <path d="M362 104V92H374" fill="none" stroke="#3fb950" stroke-width="2"/>
 <text x="378" y="118" class="gr" font-weight="700" style="font-size:13px">FluxCD</text>
-<text x="378" y="138" class="fg" style="font-size:12px">GitOps Operator</text>
+<text x="378" y="138" class="fg" style="font-size:12px">Private GitOps</text>
 <text x="378" y="164" class="dim" style="font-size:11px">reconcile: 1m</text>
 
 <!-- Flow arrows to Apps -->
@@ -66,8 +66,9 @@ text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,mon
 <text x="638" y="168" class="wh" font-weight="700" style="font-size:13px">Pi-Hole DNS</text>
 <circle class="dot" cx="794" cy="163" r="3.5" fill="#3fb950"/>
 
-<line x1="52" y1="224" x2="828" y2="224" stroke="#00d9ff" stroke-opacity=".2" stroke-dasharray="4 4"/>
+<text x="52" y="218" class="dim" style="font-size:12px">// gitops: <tspan class="gr">FluxCD</tspan> for private projects · <tspan class="cy">ArgoCD</tspan> for work environments</text>
+<line x1="52" y1="234" x2="828" y2="234" stroke="#00d9ff" stroke-opacity=".2" stroke-dasharray="4 4"/>
 
-<path d="M16 0V232M864 0V232" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
+<path d="M16 0V242M864 0V242" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
 <g fill="none" stroke="#00d9ff" stroke-width="2"></g>
 </svg>
