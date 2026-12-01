@@ -1,10 +1,10 @@
 <p align="center">
 <img src="./assets/header.svg" width="100%" align="top" alt="Oren Zipori — Senior DevOps Engineer at AU10TIX. 20+ years IT to DevOps, Kubernetes, GitOps, Cloud Automation, and Agentic Workflows.">
 <a href="https://linkedin.com/in/orenzipori"><img src="./assets/links/linkedin.svg" width="50%" align="top" alt="LinkedIn — /in/orenzipori"></a><a href="https://github.com/users/orenzp/projects/1"><img src="./assets/links/projects.svg" width="50%" align="top" alt="Self-Hosting Home Lab Project"></a>
-<img src="./assets/about.svg" width="100%" align="top" alt="About Oren Zipori — 20+ years IT admin turned Senior DevOps Engineer at AU10TIX (previously AT&T Israel R&D and eToro). Focused on Terraform, Kubernetes, GitOps, DevSecOps, and agentic workflows.">
+<img src="./assets/about.svg" width="100%" align="top" alt="About Oren Zipori — 20+ years IT admin turned Senior DevOps Engineer at AU10TIX (previously AT&T Israel R&D and eToro). Focused on Terraform, Kubernetes, GitOps (ArgoCD for work, FluxCD for private projects), DevSecOps, and agentic workflows.">
 <img src="./assets/ai-workflows.svg" width="100%" align="top" alt="AI & Agentic Workflows — Work Environment: rolling out agentic workflows with Claude Code. Personal & Home Lab: Google Gemini and Antigravity.">
-<img src="./assets/homelab.svg" width="100%" align="top" alt="Home Lab Setup — GitHub Cluster Config YAML syncs with FluxCD on a Kubernetes Home Lab cluster to deploy and reconcile Home Assistant and Pi-Hole.">
-<img src="./assets/stack.svg" width="100%" align="top" alt="Tech Stack — Cloud & Infra: AWS, Azure, Terraform, Raspberry Pi. K8s & CI/CD: Kubernetes, Docker, GitHub Actions, Jenkins, FluxCD, Argo. AI & Agents: Claude Code, Google Gemini, Antigravity. Languages & OS: Linux, Bash, Python, Markdown. Tools: Git, VS Code, Vim, Postman.">
+<img src="./assets/homelab.svg" width="100%" align="top" alt="Home Lab Setup — Private projects use FluxCD on a Kubernetes Home Lab cluster (Home Assistant, Pi-Hole); work projects use ArgoCD for GitOps.">
+<img src="./assets/stack.svg" width="100%" align="top" alt="Tech Stack — Cloud & Infra: AWS, Azure, Terraform, Raspberry Pi. K8s & CI/CD: Kubernetes, Docker, GitHub Actions, Jenkins, ArgoCD, FluxCD. AI & Agents: Claude Code, Google Gemini, Antigravity. Languages & OS: Linux, Bash, Python, Markdown. Tools: Git, VS Code, Vim, Postman.">
 <img src="./assets/footer.svg" width="100%" align="top" alt="Connection to orenzp closed. // EOF">
 </p>
 
