@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="286" viewBox="0 0 880 286" role="img" aria-labelledby="t d">
+<title id="t">Tech Stack &amp; Tools</title>
+<desc id="d">Cloud &amp; Infra: AWS, Azure, Terraform, Raspberry Pi. K8s &amp; CI/CD: Kubernetes, Docker, GitHub Actions, Jenkins, FluxCD, Argo. AI &amp; Agents: Claude Code, Google Gemini, Antigravity. Languages &amp; OS: Linux, Bash, Python, Markdown. Tools: Git, VS Code, Vim, Postman.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:14px}
+.dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.wh{fill:#f0fbff}.or{fill:#d97757}.pu{fill:#a78bfa}
+@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.ln{animation:fadein .35s ease-out both}
+.cursor{animation:blink 1.05s step-end infinite}
+.dot{animation:pulse 2s ease-in-out infinite}
+.flow{stroke-dasharray:6 6;animation:flow 1.2s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+</style>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00d9ff" stroke-opacity=".06"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="sglow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+
+</defs>
+<path d="M16 -40V326M864 -40V326" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<rect x="16" y="0" width="848" height="286" fill="#03040a"/>
+<rect x="16" y="0" width="848" height="286" fill="url(#grid)"/>
+<text x="52" y="34" class="dim"><tspan class="gr">$</tspan> ls -la /usr/local/stack</text>
+<g class="ln" style="animation-delay:0.15s">
+<text x="52" y="75" class="dim" style="font-size:13px">cloud &amp; infra</text>
+<text x="166" y="75" class="cy" style="font-size:13px">›</text>
+<rect x="186.0" y="56" width="50.3" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M186.0 64V56H194.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="199.0" y="75" font-weight="700" fill="#00d9ff" style="font-size:13px">AWS</text>
+<rect x="246.3" y="56" width="66.5" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M246.3 64V56H254.3" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="259.3" y="75" font-weight="700" fill="#00d9ff" style="font-size:13px">Azure</text>
+<rect x="322.8" y="56" width="98.9" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M322.8 64V56H330.8" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="335.8" y="75" font-weight="700" fill="#00d9ff" style="font-size:13px">Terraform</text>
+<rect x="431.70000000000005" y="56" width="123.2" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M431.70000000000005 64V56H439.70000000000005" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="444.70000000000005" y="75" font-weight="700" fill="#00d9ff" style="font-size:13px">Raspberry Pi</text>
+</g>
+<g class="ln" style="animation-delay:0.25s">
+<text x="52" y="117" class="dim" style="font-size:13px">k8s &amp; ci/cd</text>
+<text x="166" y="117" class="cy" style="font-size:13px">›</text>
+<rect x="186.0" y="98" width="107.0" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M186.0 106V98H194.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="199.0" y="117" font-weight="700" fill="#00d9ff" style="font-size:13px">Kubernetes</text>
+<rect x="303.0" y="98" width="74.6" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M303.0 106V98H311.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="316.0" y="117" font-weight="700" fill="#00d9ff" style="font-size:13px">Docker</text>
+<rect x="387.6" y="98" width="139.4" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M387.6 106V98H395.6" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="400.6" y="117" font-weight="700" fill="#00d9ff" style="font-size:13px">GitHub Actions</text>
+<rect x="537.0" y="98" width="82.7" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M537.0 106V98H545.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="550.0" y="117" font-weight="700" fill="#00d9ff" style="font-size:13px">Jenkins</text>
+<rect x="629.7" y="98" width="74.6" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M629.7 106V98H637.7" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="642.7" y="117" font-weight="700" fill="#00d9ff" style="font-size:13px">FluxCD</text>
+<rect x="714.3000000000001" y="98" width="58.4" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M714.3000000000001 106V98H722.3000000000001" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="727.3000000000001" y="117" font-weight="700" fill="#00d9ff" style="font-size:13px">Argo</text>
+</g>
+<g class="ln" style="animation-delay:0.35s">
+<text x="52" y="159" class="dim" style="font-size:13px">ai &amp; agents</text>
+<text x="166" y="159" class="cy" style="font-size:13px">›</text>
+<rect x="186.0" y="140" width="115.1" height="28" fill="#d97757" fill-opacity=".07" stroke="#d97757" stroke-opacity=".55"/>
+<path d="M186.0 148V140H194.0" fill="none" stroke="#d97757" stroke-width="2"/>
+<text x="199.0" y="159" font-weight="700" fill="#d97757" style="font-size:13px">Claude Code</text>
+<rect x="311.1" y="140" width="131.3" height="28" fill="#a78bfa" fill-opacity=".07" stroke="#a78bfa" stroke-opacity=".55"/>
+<path d="M311.1 148V140H319.1" fill="none" stroke="#a78bfa" stroke-width="2"/>
+<text x="324.1" y="159" font-weight="700" fill="#a78bfa" style="font-size:13px">Google Gemini</text>
+<rect x="452.40000000000003" y="140" width="115.1" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M452.40000000000003 148V140H460.40000000000003" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="465.40000000000003" y="159" font-weight="700" fill="#00d9ff" style="font-size:13px">Antigravity</text>
+</g>
+<g class="ln" style="animation-delay:0.45s">
+<text x="52" y="201" class="dim" style="font-size:13px">lang &amp; os</text>
+<text x="166" y="201" class="cy" style="font-size:13px">›</text>
+<rect x="186.0" y="182" width="66.5" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M186.0 190V182H194.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="199.0" y="201" font-weight="700" fill="#00d9ff" style="font-size:13px">Linux</text>
+<rect x="262.5" y="182" width="58.4" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M262.5 190V182H270.5" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="275.5" y="201" font-weight="700" fill="#00d9ff" style="font-size:13px">Bash</text>
+<rect x="330.9" y="182" width="74.6" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M330.9 190V182H338.9" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="343.9" y="201" font-weight="700" fill="#00d9ff" style="font-size:13px">Python</text>
+<rect x="415.5" y="182" width="90.8" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M415.5 190V182H423.5" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="428.5" y="201" font-weight="700" fill="#00d9ff" style="font-size:13px">Markdown</text>
+</g>
+<g class="ln" style="animation-delay:0.55s">
+<text x="52" y="243" class="dim" style="font-size:13px">tools</text>
+<text x="166" y="243" class="cy" style="font-size:13px">›</text>
+<rect x="186.0" y="224" width="50.3" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M186.0 232V224H194.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="199.0" y="243" font-weight="700" fill="#00d9ff" style="font-size:13px">Git</text>
+<rect x="246.3" y="224" width="82.7" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M246.3 232V224H254.3" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="259.3" y="243" font-weight="700" fill="#00d9ff" style="font-size:13px">VS Code</text>
+<rect x="339.0" y="224" width="50.3" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M339.0 232V224H347.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="352.0" y="243" font-weight="700" fill="#00d9ff" style="font-size:13px">Vim</text>
+<rect x="399.3" y="224" width="82.7" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M399.3 232V224H407.3" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="412.3" y="243" font-weight="700" fill="#00d9ff" style="font-size:13px">Postman</text>
+</g>
+<line x1="52" y1="278" x2="828" y2="278" stroke="#00d9ff" stroke-opacity=".2" stroke-dasharray="4 4"/>
+<path d="M16 0V286M864 0V286" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
+<g fill="none" stroke="#00d9ff" stroke-width="2"></g>
+</svg>

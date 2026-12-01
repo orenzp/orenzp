@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img" aria-labelledby="t d">
+<title id="t">AI &amp; Agentic Workflows</title>
+<desc id="d">Work environment: agentic workflows with Claude Code. Personal &amp; Home Lab: Google Gemini and Antigravity.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:14px}
+.dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.wh{fill:#f0fbff}.or{fill:#d97757}.pu{fill:#a78bfa}
+@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.ln{animation:fadein .35s ease-out both}
+.cursor{animation:blink 1.05s step-end infinite}
+.dot{animation:pulse 2s ease-in-out infinite}
+.flow{stroke-dasharray:6 6;animation:flow 1.2s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+</style>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00d9ff" stroke-opacity=".06"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="sglow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+
+</defs>
+<path d="M16 -40V288M864 -40V288" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<rect x="16" y="0" width="848" height="248" fill="#03040a"/>
+<rect x="16" y="0" width="848" height="248" fill="url(#grid)"/>
+
+<text x="52" y="34" class="dim"><tspan class="gr">$</tspan> ./agent-ops --env all --status</text>
+
+<!-- Left Card: Work Environment -->
+<rect x="52" y="52" width="378" height="168" fill="#d97757" fill-opacity=".04" stroke="#d97757" stroke-opacity=".45"/>
+<path d="M52 64V52H64" fill="none" stroke="#d97757" stroke-width="2"/>
+<circle class="dot" cx="412" cy="70" r="3.5" fill="#3fb950"/>
+<text x="68" y="75" class="or" font-weight="700" style="font-size:13px">[WORK_ENV] // AGENTIC_WORKFLOWS</text>
+<text x="68" y="102" class="fg" style="font-size:13px">Championing &amp; bringing up <tspan class="wh" font-weight="700">agentic</tspan></text>
+<text x="68" y="122" class="fg" style="font-size:13px"><tspan class="wh" font-weight="700">workflows</tspan> in the work environment:</text>
+<text x="68" y="146" class="dim" style="font-size:12.5px">IaC automation, CI/CD &amp; incident triage.</text>
+<rect x="68" y="174" width="115.1" height="28" fill="#d97757" fill-opacity=".07" stroke="#d97757" stroke-opacity=".55"/>
+<path d="M68 182V174H76" fill="none" stroke="#d97757" stroke-width="2"/>
+<text x="81" y="193" font-weight="700" fill="#d97757" style="font-size:13px">Claude Code</text>
+<rect x="193.1" y="174" width="163.7" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M193.1 182V174H201.1" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="206.1" y="193" font-weight="700" fill="#00d9ff" style="font-size:13px">Agentic Workflows</text>
+
+<!-- Right Card: Personal & Lab -->
+<rect x="450" y="52" width="378" height="168" fill="#a78bfa" fill-opacity=".04" stroke="#a78bfa" stroke-opacity=".45"/>
+<path d="M450 64V52H462" fill="none" stroke="#a78bfa" stroke-width="2"/>
+<circle class="dot" cx="810" cy="70" r="3.5" fill="#3fb950"/>
+<text x="466" y="75" class="pu" font-weight="700" style="font-size:13px">[PERSONAL_LAB] // AI_AGENTS</text>
+<text x="466" y="102" class="fg" style="font-size:13px">Building with <tspan class="wh" font-weight="700">AI agents</tspan> across</text>
+<text x="466" y="122" class="fg" style="font-size:13px">personal projects &amp; homelab ops:</text>
+<text x="466" y="146" class="dim" style="font-size:12.5px">Tool prototyping, configs &amp; multi-agent.</text>
+<rect x="466" y="174" width="131.3" height="28" fill="#a78bfa" fill-opacity=".07" stroke="#a78bfa" stroke-opacity=".55"/>
+<path d="M466 182V174H474" fill="none" stroke="#a78bfa" stroke-width="2"/>
+<text x="479" y="193" font-weight="700" fill="#a78bfa" style="font-size:13px">Google Gemini</text>
+<rect x="607.3" y="174" width="115.1" height="28" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M607.3 182V174H615.3" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="620.3" y="193" font-weight="700" fill="#00d9ff" style="font-size:13px">Antigravity</text>
+
+<line x1="52" y1="240" x2="828" y2="240" stroke="#00d9ff" stroke-opacity=".2" stroke-dasharray="4 4"/>
+
+<path d="M16 0V248M864 0V248" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
+<g fill="none" stroke="#00d9ff" stroke-width="2"></g>
+</svg>

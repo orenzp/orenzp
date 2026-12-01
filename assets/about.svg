@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="242" viewBox="0 0 880 242" role="img" aria-labelledby="t d">
+<title id="t">About Oren Zipori</title>
+<desc id="d">20+ years IT to Senior DevOps Engineer at AU10TIX focusing on Terraform, Kubernetes, GitOps, DevSecOps, and agentic workflows.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:14px}
+.dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.wh{fill:#f0fbff}.or{fill:#d97757}.pu{fill:#a78bfa}
+@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.ln{animation:fadein .35s ease-out both}
+.cursor{animation:blink 1.05s step-end infinite}
+.dot{animation:pulse 2s ease-in-out infinite}
+.flow{stroke-dasharray:6 6;animation:flow 1.2s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+</style>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00d9ff" stroke-opacity=".06"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="sglow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+
+</defs>
+<path d="M16 -40V282M864 -40V282" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<rect x="16" y="0" width="848" height="242" fill="#03040a"/>
+<rect x="16" y="0" width="848" height="242" fill="url(#grid)"/>
+
+<text x="52" y="34" class="dim"><tspan class="gr">$</tspan> cat /etc/oren/profile.conf</text>
+
+<!-- Left Card: WHO_AM_I -->
+<rect x="52" y="52" width="378" height="162" fill="#00d9ff" fill-opacity=".04" stroke="#00d9ff" stroke-opacity=".35"/>
+<path d="M52 64V52H64" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="68" y="76" class="cy" font-weight="700" style="font-size:13px">// WHO_AM_I</text>
+<text x="68" y="102" class="fg" style="font-size:13px">20+ yrs in IT admin &amp; infra leadership</text>
+<text x="68" y="122" class="fg" style="font-size:13px">turned <tspan class="wh" font-weight="700">Senior DevOps Engineer</tspan>.</text>
+<text x="68" y="150" class="dim" style="font-size:12.5px">Now @ <tspan class="cy">AU10TIX</tspan> · prev <tspan class="fg">AT&amp;T R&amp;D</tspan>, <tspan class="fg">eToro</tspan></text>
+<text x="68" y="176" class="dim" style="font-size:12px">4 pillars of DevOps:</text>
+<text x="68" y="196" class="gr" style="font-size:12px">Comms · Collab · Automation · Monitoring</text>
+
+<!-- Right Card: MISSION_&_FOCUS -->
+<rect x="450" y="52" width="378" height="162" fill="#00d9ff" fill-opacity=".04" stroke="#00d9ff" stroke-opacity=".35"/>
+<path d="M450 64V52H462" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="466" y="76" class="cy" font-weight="700" style="font-size:13px">// MISSION_AND_FOCUS</text>
+<text x="466" y="102" class="fg" style="font-size:13px">Scalable cloud infra &amp; reusable</text>
+<text x="466" y="122" class="fg" style="font-size:13px"><tspan class="wh" font-weight="700">Terraform</tspan> modules on <tspan class="cy">Azure &amp; AWS</tspan>.</text>
+<text x="466" y="150" class="fg" style="font-size:13px">Kubernetes (<tspan class="cy">EKS/AKS</tspan>), GitOps (<tspan class="cy">Argo/Flux</tspan>),</text>
+<text x="466" y="170" class="fg" style="font-size:13px">DevSecOps CI/CD &amp; <tspan class="gr">agentic workflows</tspan>.</text>
+<text x="466" y="196" class="dim" style="font-size:12px">Documenting &amp; sharing private lab builds.</text>
+
+<line x1="52" y1="234" x2="828" y2="234" stroke="#00d9ff" stroke-opacity=".2" stroke-dasharray="4 4"/>
+
+<path d="M16 0V242M864 0V242" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
+<g fill="none" stroke="#00d9ff" stroke-width="2"></g>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="232" viewBox="0 0 880 232" role="img" aria-labelledby="t d">
+<title id="t">Home Lab Kubernetes &amp; GitOps Topology</title>
+<desc id="d">GitHub cluster config YAML syncs with FluxCD on a Kubernetes Home Lab cluster to deploy and reconcile Home Assistant and Pi-Hole.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:14px}
+.dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.wh{fill:#f0fbff}.or{fill:#d97757}.pu{fill:#a78bfa}
+@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.ln{animation:fadein .35s ease-out both}
+.cursor{animation:blink 1.05s step-end infinite}
+.dot{animation:pulse 2s ease-in-out infinite}
+.flow{stroke-dasharray:6 6;animation:flow 1.2s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+</style>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00d9ff" stroke-opacity=".06"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="sglow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+
+</defs>
+<path d="M16 -40V272M864 -40V272" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<rect x="16" y="0" width="848" height="232" fill="#03040a"/>
+<rect x="16" y="0" width="848" height="232" fill="url(#grid)"/>
+
+<text x="52" y="34" class="dim"><tspan class="gr">$</tspan> kubectl get topology -n homelab --watch</text>
+
+<!-- Box 1: GitHub & GitOps -->
+<rect x="52" y="76" width="196" height="106" fill="#00d9ff" fill-opacity=".05" stroke="#00d9ff" stroke-opacity=".5"/>
+<path d="M52 88V76H64" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="68" y="100" class="cy" font-weight="700" style="font-size:12px">GITHUB // GITOPS</text>
+<text x="68" y="128" class="wh" font-weight="700" style="font-size:13px">Cluster Config</text>
+<text x="68" y="148" class="dim" style="font-size:12px">declarative YAML</text>
+<text x="68" y="168" class="gr" style="font-size:11.5px">● source of truth</text>
+
+<!-- Flow arrow 1 -->
+<line x1="248" y1="129" x2="334" y2="129" stroke="#00d9ff" stroke-width="2" class="flow"/>
+<polygon points="334,124 344,129 334,134" fill="#00d9ff"/>
+<text x="294" y="118" text-anchor="middle" class="dim" style="font-size:11px">syncs</text>
+
+<!-- Box 2: K8s Cluster + FluxCD -->
+<rect x="344" y="58" width="484" height="142" fill="#00d9ff" fill-opacity=".03" stroke="#00d9ff" stroke-opacity=".4" stroke-dasharray="6 3"/>
+<text x="360" y="78" class="cy" font-weight="700" style="font-size:12px">HOME_LAB_CLUSTER (K8S)</text>
+
+<rect x="362" y="92" width="176" height="90" fill="#3fb950" fill-opacity=".06" stroke="#3fb950" stroke-opacity=".6"/>
+<path d="M362 104V92H374" fill="none" stroke="#3fb950" stroke-width="2"/>
+<text x="378" y="118" class="gr" font-weight="700" style="font-size:13px">FluxCD</text>
+<text x="378" y="138" class="fg" style="font-size:12px">GitOps Operator</text>
+<text x="378" y="164" class="dim" style="font-size:11px">reconcile: 1m</text>
+
+<!-- Flow arrows to Apps -->
+<path d="M538 124 H576 V112 H612" fill="none" stroke="#3fb950" stroke-width="1.8" class="flow"/>
+<polygon points="612,107 622,112 612,117" fill="#3fb950"/>
+<path d="M538 150 H576 V164 H612" fill="none" stroke="#3fb950" stroke-width="1.8" class="flow"/>
+<polygon points="612,159 622,164 612,169" fill="#3fb950"/>
+
+<!-- App 1: Home Assistant -->
+<rect x="622" y="90" width="188" height="42" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<text x="638" y="116" class="wh" font-weight="700" style="font-size:13px">Home Assistant</text>
+<circle class="dot" cx="794" cy="111" r="3.5" fill="#3fb950"/>
+
+<!-- App 2: Pi-Hole -->
+<rect x="622" y="142" width="188" height="42" fill="#00d9ff" fill-opacity=".07" stroke="#00d9ff" stroke-opacity=".55"/>
+<text x="638" y="168" class="wh" font-weight="700" style="font-size:13px">Pi-Hole DNS</text>
+<circle class="dot" cx="794" cy="163" r="3.5" fill="#3fb950"/>
+
+<line x1="52" y1="224" x2="828" y2="224" stroke="#00d9ff" stroke-opacity=".2" stroke-dasharray="4 4"/>
+
+<path d="M16 0V232M864 0V232" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
+<g fill="none" stroke="#00d9ff" stroke-width="2"></g>
+</svg>
